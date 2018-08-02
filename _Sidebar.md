@@ -4,6 +4,7 @@
 
 
 ### HTTP API简介
+* [API English Document](https://github.com/IquantChain/iquant_exchange_api/wiki)
 * [API调用描述（**必读**）](API调用描述（必读）)<br>
 * [代码错误说明](代码错误说明)<br>
 * [公共参数说明](公共参数)<br>
