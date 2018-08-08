@@ -28,5 +28,5 @@
 * [撤销当前订单](撤单)<br>
 ***
 
-如果使用API​​时出现任何问题，请联系我们：https://api.5iquant.org 或者https://ex.5iquant.org 
+如果使用API​​时出现任何问题，请联系我们：https://api.5iquant.org
 
