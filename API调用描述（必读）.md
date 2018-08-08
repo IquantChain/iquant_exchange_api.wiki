@@ -14,7 +14,7 @@
 
 7.请求提交频率：每个IP每秒20次（针对交易和帐户API）;市场API没有限制**  
 
-## /oauth/token  
+## 获取token 
 
 获取token需登录[iquant](https://api.5iquant.org/或者https://ex.5iquant.org)并通过“我的-安全设置-获取token”获取access\_token  
 
