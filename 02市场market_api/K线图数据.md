@@ -36,13 +36,8 @@
 # 请求
 POST https://api.5iquant.org/api/market/history
 #Request.Body
-{
-  "symbol":"ETH_BTC",
-  "resolution":"1440",
-  "from":"1531238400",
-  "to":"1532102400",
-  "version":"01"
-}
+     symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400&version=01
+
 # 响应
 {
   "s":"ok",
