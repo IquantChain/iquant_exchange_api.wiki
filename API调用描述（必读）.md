@@ -1,8 +1,8 @@
 # API调用指令  
 
-1.基于Https协议的所有请求都应将请求头信息Content-Type设置为：'application/json'。  
+1.基于Https协议的所有请求都应将请求头信息Content-Type设置为：'application/x-www-form-urlencoded'。  
 
-2.所有输入和输出数据均为JSON格式。  
+2.所有输出数据均为JSON格式。  
 
 3.访问根URL：https://api.5iquant.org  
 
