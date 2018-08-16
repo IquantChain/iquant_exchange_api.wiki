@@ -12,13 +12,11 @@
 
 6.访问API需携带公共的请求需携带公共的请求参数。详情请查阅公共参数API和对应的API。  
 
-7.请求提交频率：每个IP每秒20次（针对交易和帐户API）;市场API没有限制**  
-
 ## 获取token 
 
-获取token需登录[iquant](https://api.5iquant.org/或者https://ex.5iquant.org)并通过“我的-安全设置-获取token”获取access\_token  
+获取token需登录[iquant](https://api.5iquant.org/)并通过“我的-安全设置-获取token”获取access\_token  
 
 >access\_token:标记API调用者的登录信息  
 
 
-**注意:access\_token等同于您的登录信息。为了您的用户信息以及资产安全。access\_token失效后需重新获取验证您的登录信息.  
+**注意:access\_token等同于您的登录信息。为了您的用户信息以及资产安全，access\_token失效后需重新获取验证您的登录信息.  
