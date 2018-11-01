@@ -1,13 +1,12 @@
-#iquant Quantitative Trading API简介<br>
+#iquant Quantitative Trading API简介
 开放而简单，iquant API确保您可以构建自己的交易工具，以实现更有效的交易策略。 iquant API现在可用于以下功能：
 ### HTTP API简介
 * [API English Document](https://github.com/IquantChain/iquant_exchange_api_en/wiki)
 * [API调用描述（**必读**）](API调用描述（必读）)<br>
 * [代码错误说明](代码错误说明)<br>
 * [公共参数说明](公共参数)<br>
-**市场API**
+**市场API**	**市场API**
 * [获取报价信息](报价信息)<br>
-* [币种对报价](单个币种对报价信息)<br>
 * [获取最新交易数据](最新成交)<br>
 * [获取K线数据](K线图数据)<br>
 * [委托记录](委托记录)<br>
@@ -21,12 +20,7 @@
 * [订单状态](获取订单状态)<br>	
 * [我的历史委托](我的历史委托)<br>	
 * [我的当前委托](我的当前委托)<br>
-* [我的历史委托](我的历史委托)<br>
 * [我的历史成交](我的历史成交)<br>
-* [撤销订单](撤单)<br>
-* [货币对查询下单限制](货币对查询下单限制)<br>
-* [币币交易](下单)<br>
 * [撤销当前订单](撤单)<br>
-* [订单状态](订单信息)<br>
 ***
  如果使用API​​时出现任何问题，请联系我们：https://api.5iquant.org
