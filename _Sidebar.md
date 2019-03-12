@@ -28,4 +28,4 @@
 
 ***
 
-如果使用API​​时出现任何问题，请联系我们：https://api.5iquant.org
+如果使用API​​时出现任何问题，请联系我们：https://api.5iqt.org
