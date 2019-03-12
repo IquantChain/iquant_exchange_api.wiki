@@ -16,7 +16,7 @@
 
 ## 获取token 
 
-获取token需登录[iquant](https://api.5iquant.org/)并通过“我的-安全设置-获取token”获取access\_token  
+获取token需登录[iquant](https://api.5iqt.org/)并通过“我的-安全设置-获取token”获取access\_token  
 
 >access\_token:标记API调用者的登录信息  
 
