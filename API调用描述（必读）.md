@@ -4,7 +4,7 @@
 
 2.所有输出数据均为JSON格式。  
 
-3.访问根URL：https://api.5iquant.org  
+3.访问根URL：https://api.5iqt.org  
 
 4.个人信息API、交易API、资产API相关接口需要登录信息。登录信息数据放在HTTP请求的公共参数中，授权是签名结果字符串。
 
