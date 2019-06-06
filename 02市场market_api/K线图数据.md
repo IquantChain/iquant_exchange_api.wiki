@@ -2,7 +2,7 @@
 
 * 请求说明：获取K线图数据  
 
-* 请求地址：https://api.5iquant.org/api/market/history 
+* 请求地址：https://api.5iqt.org/api/market/history 
 
 * 请求类型：POST  
 
@@ -34,7 +34,7 @@
 
 ```
 # 请求
-POST https://api.5iquant.org/api/market/history
+POST https://api.5iqt.org/api/market/history
 #Request.Body
      symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400&version=01
 
