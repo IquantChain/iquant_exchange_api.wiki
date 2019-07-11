@@ -30,7 +30,7 @@
   |v|数组|成交量|
   |nextTime|字符串|下一个K线柱的时间 如果在请求期间无数据 状态码为 no_data|  
 
-* 示例： 
+* 示例： https://api.5iqt.org/api/market/history?symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400&version=01
 
 ```
 # 请求
